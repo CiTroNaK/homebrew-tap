@@ -1,6 +1,6 @@
 cask "quick-access-for-pass" do
-  version "0.9.0"
-  sha256 "5634f7021a28be0080bc7e21d071c932fd4fc7ad22390ce4173d53c50c317d22"
+  version "0.10.0"
+  sha256 "fc4428618d46fb7b719ad538f34d6b090bec8fac5f39a7316d1546990b53da67"
 
   url "https://github.com/CiTroNaK/Quick-Access-for-Pass/releases/download/v#{version}/Quick.Access.for.Pass-#{version}.zip"
   name "Quick Access for Pass"
